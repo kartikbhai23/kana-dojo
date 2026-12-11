@@ -396,27 +396,27 @@
     "correctIndex": 0
   },
   {
-  "question": "What is the Japanese custom of removing shoes before entering a home called?",
-  "difficulty": "medium",
-  "answers": [
-    "Genkan",
-    "Omotenashi",
-    "Karaoke",
-    "Matsuri"
-  ],
-  "correctIndex": 0
-},
+    "question": "What is the Japanese custom of removing shoes before entering a home called?",
+    "difficulty": "medium",
+    "answers": [
+      "Genkan",
+      "Omotenashi",
+      "Karaoke",
+      "Matsuri"
+    ],
+    "correctIndex": 0
+  },
   {
-  "question": "Which Japanese dish consists of rice balls often wrapped in seaweed?",
-  "difficulty": "easy",
-  "answers": [
-    "Onigiri",
-    "Tempura",
-    "Sukiyaki",
-    "Yakitori"
-  ],
-  "correctIndex": 0
-},
+    "question": "Which Japanese dish consists of rice balls often wrapped in seaweed?",
+    "difficulty": "easy",
+    "answers": [
+      "Onigiri",
+      "Tempura",
+      "Sukiyaki",
+      "Yakitori"
+    ],
+    "correctIndex": 0
+  },
   {
     "question": "What is the traditional Japanese garment worn on special occasions called?",
     "difficulty": "easy",
@@ -440,16 +440,16 @@
     "correctIndex": 0
   },
   {
-  "question": "What is the name of the bullet train network in Japan? (Community variation 2)",
-  "difficulty": "easy",
-  "answers": [
-    "Shinkansen",
-    "Metro Line",
-    "Skyrail",
-    "Kairo"
-  ],
-  "correctIndex": 0
-},
+    "question": "What is the name of the bullet train network in Japan? (Community variation 2)",
+    "difficulty": "easy",
+    "answers": [
+      "Shinkansen",
+      "Metro Line",
+      "Skyrail",
+      "Kairo"
+    ],
+    "correctIndex": 0
+  },
   {
     "question": "Which traditional Japanese sport involves wrestling in a ring?",
     "difficulty": "easy",
@@ -469,6 +469,17 @@
       "Sukiyaki",
       "Tonkatsu",
       "Oden"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which animal is famously associated with Inari shrines in Japan? (Community variation 33)",
+    "difficulty": "easy",
+    "answers": [
+      "Fox",
+      "Crane",
+      "Turtle",
+      "Deer"
     ],
     "correctIndex": 0
   }
